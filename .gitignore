@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+labs/lab01/data/users.csv
+labs/lab01/data/log.json
