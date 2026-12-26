@@ -1,1 +1,4 @@
-ruff>=0.5.0
+ruff==0.17.8
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic==2.14.4
