@@ -1,0 +1,129 @@
+[
+  {
+    "Domain": "internal.corp.ua",
+    "Issuer": "Let's Encrypt",
+    "ValidFrom": "2026-09-29",
+    "ValidTo": "2026-12-28",
+    "KeyLength": 256,
+    "SignatureAlgorithm": "ECDSA-SHA256"
+  },
+  {
+    "Domain": "legacy-app.local",
+    "Issuer": "Self-Signed",
+    "ValidFrom": "2025-01-15",
+    "ValidTo": "2026-12-11",
+    "KeyLength": 1024,
+    "SignatureAlgorithm": "SHA1withRSA"
+  },
+  {
+    "Domain": "blog.company.com",
+    "Issuer": "Let's Encrypt",
+    "ValidFrom": "2026-09-17",
+    "ValidTo": "2027-01-05",
+    "KeyLength": 256,
+    "SignatureAlgorithm": "ECDSA-SHA256"
+  },
+  {
+    "Domain": "hr.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-10-01",
+    "ValidTo": "2027-01-10",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA256"
+  },
+  {
+    "Domain": "status.company.com",
+    "Issuer": "Let's Encrypt",
+    "ValidFrom": "2026-10-01",
+    "ValidTo": "2027-01-30",
+    "KeyLength": 256,
+    "SignatureAlgorithm": "ECDSA-SHA384"
+  },
+  {
+    "Domain": "mail.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-10-13",
+    "ValidTo": "2027-02-19",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA256"
+  },
+  {
+    "Domain": "docs.company.com",
+    "Issuer": "Let's Encrypt",
+    "ValidFrom": "2026-10-01",
+    "ValidTo": "2027-02-24",
+    "KeyLength": 256,
+    "SignatureAlgorithm": "ECDSA-SHA256"
+  },
+  {
+    "Domain": "cdn.company.com",
+    "Issuer": "Let's Encrypt",
+    "ValidFrom": "2026-10-01",
+    "ValidTo": "2027-03-06",
+    "KeyLength": 256,
+    "SignatureAlgorithm": "ECDSA-SHA256"
+  },
+  {
+    "Domain": "old-portal.local",
+    "Issuer": "Self-Signed",
+    "ValidFrom": "2026-08-01",
+    "ValidTo": "2027-04-15",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "MD5withRSA"
+  },
+  {
+    "Domain": "www.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-11-01",
+    "ValidTo": "2027-05-30",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA256"
+  },
+  {
+    "Domain": "api.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-08-01",
+    "ValidTo": "2027-08-13",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA256"
+  },
+  {
+    "Domain": "shop.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-08-01",
+    "ValidTo": "2027-09-07",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA384"
+  },
+  {
+    "Domain": "vpn.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-08-01",
+    "ValidTo": "2027-10-17",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA256"
+  },
+  {
+    "Domain": "crm.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-08-01",
+    "ValidTo": "2027-11-16",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA256"
+  },
+  {
+    "Domain": "pay.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-08-01",
+    "ValidTo": "2027-12-06",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA512"
+  },
+  {
+    "Domain": "incomplete.company.com",
+    "Issuer": "DigiCert",
+    "ValidFrom": "2026-10-01",
+    "KeyLength": 2048,
+    "SignatureAlgorithm": "RSA-SHA256"
+  }
+]

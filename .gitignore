@@ -5,3 +5,5 @@ __pycache__/
 .ruff_cache/
 labs/lab01/data/users.csv
 labs/lab01/data/log.json
+labs/lab02/data/data_v10/ssl_expiry_report.csv
+labs/lab02/data/data_v10/ssl_expiry_report.json
